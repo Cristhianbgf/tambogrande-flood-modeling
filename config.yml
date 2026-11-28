@@ -1,0 +1,245 @@
+# Study settings shared by all scripts.
+# The Earth Engine project is read from the EE_PROJECT environment variable, not from this file.
+
+crs: "EPSG:32717"          # WGS 84 / UTM zone 17S (metres)
+
+# Approximate location of the SENAMHI Tambogrande hydrological station on the Piura River.
+# Scripts snap it to the main channel using MERIT Hydro upstream area.
+outlet:
+  lon: -80.340
+  lat: -4.930
+  snap_radius_m: 1500
+
+# 2D model domain: Piura River floodplain around Tambogrande (lon/lat, WGS 84).
+model_domain:
+  west: -80.42
+  south: -5.02
+  east: -80.28
+  north: -4.86
+
+event:
+  name: "March 2023 Piura River flood"
+  start: "2023-03-01"
+  end: "2023-03-25"
+  peak_reported: "2023-03-14"     # peak flows reported at the Tambogrande station
+
+sentinel1:
+  pre_event: ["2023-02-01", "2023-02-28"]
+  # 2023-03-19 is kept on purpose: it is a lone descending scene (relative orbit 40) with no
+  # same-orbit pre-event reference, so script 04 skips it and flags it in the CSV.
+  post_event_dates: ["2023-03-10", "2023-03-19", "2023-03-22"]
+  vv_threshold_db: -16               # central post-event VV threshold for open water
+  vv_threshold_sensitivity_db: [-15, -18]
+  change_db: -3                      # flooded if (post - pre) is below this
+
+dem_resolution_m: 30
+landcover_resolution_m: 10
+
+# Observed data from SENAMHI (public API, hourly automatic stations).
+senamhi:
+  base_url: "https://servicios.senamhi.gob.pe/api/station"
+  gauge_station_id: "47E0522C"            # TAMBO GRANDE hydrological station (EHA)
+  categories: ["EMA", "EHA", "EAMA", "EHMA"]
+  buffer_km: 5                            # station selection: basin plus this buffer
+  regional_months: ["2023-02", "2023-04"] # rainfall and level of all selected stations
+  gauge_months: ["2023-01", "2025-12"]    # level of the gauge station
+  utc_offset_h: -5                        # readings are Peruvian local time (assumed, the API gives no time zone)
+  pause_s: 0.6
+  request_timeout_s: 60
+
+# Daily discharge supplied as an Excel file (mm/day over the basin).
+obs:
+  daily_file: "data/raw/obs/Caudales_diarios_TAMBOGRANDE_PE_47E0522C.xlsx"
+  # Catchment area published for gauge PE_47E0522C in CAMELS-PE v1.0.1 (attribute topo.area, from
+  # FABDEM v1.2): https://observatorio.senamhi.gob.pe/data/camels-pe/catalog.json
+  # The mm/day discharge is converted to m3/s with this area.
+  area_km2: 6392.086
+  rating_min_hours_per_day: 20
+  rating_years: [2023, 2024, 2025]
+
+# Level forecast at the gauge (scripts 08-10).
+forecast:
+  start: "2015-01-01 00:00"
+  end: "2025-12-31 23:00"
+  horizons_h: [6, 12]
+  rainy_months: [1, 2, 3, 4]
+  # Whole years; a row belongs to a period only if t and t+H both do. Script 10 uses the development
+  # period (every non-test year) and the test period. The gauge has no data in 2022 and few hours in
+  # 2018-2021 (see coverage_2015_2025.csv), and training on 2015-2017 alone left nothing after the 2016-2017
+  # base-level shift in any fit, so the development years are used together in a leave-one-block-out CV
+  # (cv_blocks) instead of a fixed train / validation split. Test 2023-2025 is only scored.
+  # train and val are kept only because script 09 reads split.train for the travel-time correlation.
+  split:
+    development: [2015, 2021]
+    test: [2023, 2025]
+    train: [2015, 2017]
+    val: [2018, 2021]
+  # Blocks of the leave-one-block-out CV (a row belongs to a block only if t and t+H both do).
+  cv_blocks: [[2015, 2015], [2016, 2016], [2017, 2017], [2018, 2019], [2020, 2021]]
+  high_percentile: 90          # "high" hours: observed level at t+H >= this percentile of the threshold-year levels
+  event_percentile: 95
+  rise_threshold_m: 0.3
+  # Years whose training hours define the "high" and event thresholds. The gauge base level jumps by
+  # about 1.2 m between 2016 and 2017 (dry-season minimum 0.23 m in 2015, -0.17 m in 2016, 1.37 m in 2017, 1.51 m in
+  # 2023), so only 2017 matches the base level of the test period.
+  threshold_years: [2017, 2017]
+  # Hours the rain labelled t is delayed before it is used as a feature. Set by the timing check in
+  # script 10 (data/processed/rain_timing_check.csv): in March 2023 the SENAMHI hourly rain labelled t
+  # correlates 0.770 with IMERG in (t-1, t] and 0.773 in (t, t+1]; the difference is below 0.02 and the
+  # best window is not (t-1, t], so the rule gives 1 h. The script stops if the check disagrees.
+  rain_shift_h: 1
+
+# Event HEC-HMS model (scripts 11-16). Script 14 writes the HMS project from the tables of scripts 11 and 12,
+# script 15 runs it in batch, script 16 calibrates it, script 13 scores the runs (docs/hms_model.md).
+hms:
+  # Simulation window, local time (UTC-5), 1 h step. Rainfall values are stamped at the END of the hour
+  # they cover: the reading at t is the depth in (t-1, t].
+  start: "2023-03-01 00:00"
+  end: "2023-04-01 00:00"
+  step_h: 1
+  calibration: ["2023-03-08 00:00", "2023-03-19 00:00"]   # objective window: 265 h, no gaps in the observed flow
+  validation: ["2023-03-20 00:00", "2023-03-31 23:00"]
+  # Subbasin delineation (script 11): MERIT Hydro (Yamazaki et al., 2019) via Earth Engine.
+  merit_margin_deg: 0.05           # margin around the basin bounding box for the MERIT download
+  gauge_nodes:                     # hydrometric stations that may become nodes (id: label used in HMS)
+    47E037CA: Corral_del_Medio
+    47E067B6: Salitral
+    47E074C0: Hacienda_Barrios
+    47E08444: San_Pedro
+    47E0415A: Nacara
+  outlet_label: Tambo_Grande
+  snap_radius_m: 1500
+  snap_min_upa_km2: 50             # nearest channel cell = upstream area at least this large
+  min_node_upa_km2: 100            # a gauge snapped to less upstream area than this is merged downstream
+  reach_velocity_ms: 2.5           # initial Lag routing: lag = length / velocity
+  rain_stations_buffer_km: 20      # rain gauges: inside the basin plus this buffer
+  camels_catalog_url: "https://observatorio.senamhi.gob.pe/data/camels-pe/catalog.json"
+  camels_polygons_url: "https://observatorio.senamhi.gob.pe/data/camels-pe/catchments.geojson"
+  camels_id: "PE_47E0522C"
+  root_depth_m: 0.5                # maximum deficit = available water capacity x root depth
+  initial_deficit_fraction: 0.5    # starting value for calibration, not an estimate of the real state
+  recession_constant: 0.9          # starting values for calibration
+  ratio_to_peak: 0.1
+  # Files. Paths are relative to the repository root.
+  inputs_dss: "hec/hms/tambogrande_2023_inputs.dss"
+  install_dir: "C:/Program Files/HEC/HEC-HMS/4.14"   # folder with HEC-HMS.cmd (used by scripts 15 and 16)
+  project_dir: "hec/hms/tambogrande_2023"
+  out_dir: "data/processed/hms"
+  # Results of the runs, read by script 13. HMS writes them to the run's own DSS file (DSS File field of the
+  # run, set by script 14 to <run name>.dss in the project folder); {run} is replaced by the run name.
+  # results_pathname is a case-insensitive glob matched against the DSS catalogue; {element} and {run}
+  # are replaced as above. The manual (Directories and Files) shows result pathnames as
+  # //ELEMENT/FLOW/01JAN1985/1HOUR/RUN:RUN NAME/ (empty A part); script 13 lists the FLOW records and
+  # stops if the pattern matches none or more than one record.
+  results_dss: "hec/hms/tambogrande_2023/{run}.dss"
+  results_pathname: "/*/{element}/FLOW/*/1HOUR/RUN:{run}/"
+  results_element: "J_Tambo_Grande"
+  results_run: "Calibrated"
+  evaluation_runs: ["Initial", "Global_v1", "Calibrated", "Calibrated_q05", "Calibrated_q15"]
+  nacara_element: "J_Nacara"
+  nacara_station: "47E0415A"       # Puente Nacara level gauge (senamhi_hourly.csv, N_NIVELAGUA)
+  # Events. The keys above are the March 2023 calibration event; an event lists only what differs.
+  # Independent validation: February 2024, never used for calibration. Rules fixed before any result:
+  # the simulation starts on 2024-01-01 with the initial deficit equal to the maximum deficit (end of the dry
+  # season) and the initial baseflow taken from the first observed hourly flow of the event record; only
+  # 2024-02-01 to 2024-02-29 23:00 is scored, on observed hours.
+  events:
+    feb2024:
+      start: "2024-01-01 00:00"
+      end: "2024-03-01 00:00"
+      windows:
+        blind_feb2024: ["2024-02-01 00:00", "2024-02-29 23:00"]
+      rain_hourly_csv: "data/processed/senamhi_hourly_2015_2025.csv"   # script 08, same station set
+      level_hourly_csv: "data/processed/senamhi_hourly_2015_2025.csv"
+      flow_from_level: true            # hourly Q from the 2023 rating curve (script 07), gaps kept
+      imerg_compare: false
+      initial_deficit_fraction_fixed: 1.0
+      pet_months: ["2024-01", "2024-02"]
+      inputs_dss: "hec/hms/tambogrande_feb2024_inputs.dss"
+      out_dir: "data/processed/hms/feb2024"
+      project_dir: "hec/hms/tambogrande_feb2024"
+      results_dss: "hec/hms/tambogrande_feb2024/{run}.dss"
+      evaluation_runs: ["Initial", "Global_v1", "Calibrated", "Calibrated_q05", "Calibrated_q15"]
+
+# Revision 2 of the HEC-HMS model (scripts 17 to 20, docs/hms_model.md): spin-up from 1 November, Linear Reservoir baseflow,
+# calibration on two seasons, blind validation on the seasons below against CAMELS-PE daily flow.
+# Rules fixed before any model run, except the rain range filter added after the first blind run (docs/hms_model.md, section 7). The inclusion rule was set to 95 % / 50 % after looking at CAMELS-PE coverage
+# (data availability only) and before any model run; the first draft used 80 % of CAMELS days.
+hms_seasons:
+  camels_zenodo_zip: "https://zenodo.org/api/records/21195425/files/CAMELS-PE_v1.0.1.zip/content"
+  camels_member: "CAMELS-PE/03_timeseries/by_catchment/PE_47E0522C.csv"
+  camels_daily_csv: "data/processed/hms/camels_pe_PE_47E0522C_daily_flow.csv"
+  candidates: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2025]
+  calibration_seasons: [2023, 2024]
+  extreme_season: 2017
+  spinup: "11-01"                    # 1 November of the previous year, initial deficit = maximum deficit
+  min_gauges: 3
+  min_pct_hours: 95.0                # of the scored hours with at least min_gauges rain gauges reporting
+  min_pct_days: 50.0                 # of the scored days with CAMELS-PE flow
+  calibration:                       # objective = 0.5 NSE(march2023 hourly, rating curve) + 0.5 NSE(feb2024 daily, CAMELS-PE)
+    march2023_hourly: ["2023-03-08 00:00", "2023-03-19 00:00"]
+    feb2024_daily: ["2024-02-01", "2024-02-29"]
+    march2023_run_end: "2023-04-01 00:00"
+    feb2024_run_end: "2024-03-01 00:00"
+  seen_window: ["2023-03-20 00:00", "2023-03-31 23:00"]
+  de: {seed: 42, popsize_per_param: 5, generations: 9, nm_maxfev: 100}
+  sensitivity_initial_flow: [0.5, 2.0]
+  out_dir: "data/processed/hms/seasons"
+  inputs_dss: "hec/hms/tambogrande_seasons_inputs.dss"
+  project_dir: "hec/hms/tambogrande_seasons"
+  rain_hourly_csv: "data/processed/senamhi_hourly_2015_2025.csv"
+
+# HEC-RAS 2D model of the Piura River around Tambogrande (scripts 21 to 24, docs/hec_ras_model.md). The inflow is the
+# observed hourly flow at the Tambo Grande gauge (rating curve of script 07); the HEC-HMS model is not used (it did not
+# validate blind, docs/hms_model.md). Rules below were fixed before the first calibration run.
+hec_ras:
+  install_dir: "C:/Program Files (x86)/HEC/HEC-RAS/7.0.2"   # HEC-RAS 7.0.2 (Ras.exe, RasProcess.exe, RasMapperLib.dll)
+  project_dir: "hec/ras/tambogrande"
+  project_name: "tambogrande"
+  out_dir: "data/processed/ras"
+  area_name: "Piura"
+  dem: "data/raw/dem_fabdem.tif"          # FABDEM v1-2 (trees and buildings removed); same skill as GLO-30 against GEDI
+  landcover: "data/raw/worldcover_2021.tif"
+  hand: "data/raw/merit_hand.tif"
+  upa: "data/raw/merit_upa.tif"
+  river_upa_km2: 5000                     # main channel: MERIT upstream area >= this
+  floodplain: {hand_max_m: 10, max_distance_m: 2000, smooth_m: 60}
+  # Domain cut (x0, y0, x1, y1, UTM 17S): the west side where the river crosses it once (x = 563000), the east side one
+  # DEM cell inside the DEM edge (faces on the last half cell have no terrain).
+  cut_box: [563000, 9443130, 581790, 9464730]
+  cell_size_m: 50
+  boundary:
+    upstream: {name: "Upstream", x: 581790, river_y: 9447830, outward_m: 5}
+    downstream: {name: "Downstream", x: 563000, river_y: 9454450, outward_m: -5}
+    half_width_m: 800                     # BC lines cover the river +/- this along the side of the perimeter
+  computation_interval: "20SEC"
+  # Manning's n per ESA WorldCover class: typical values inside the ranges of Chow (1959, Open-Channel Hydraulics,
+  # table 5-6) for the matching channel / floodplain description. The calibration scales all of them by one factor.
+  manning_base:
+    10: ["Tree cover", 0.10]
+    20: ["Shrubland", 0.07]
+    30: ["Grassland", 0.035]
+    40: ["Cropland", 0.04]
+    50: ["Built-up", 0.10]
+    60: ["Bare-sparse vegetation", 0.03]
+    80: ["Permanent water", 0.03]
+    90: ["Herbaceous wetland", 0.07]
+  manning_nodata: 0.04
+  # 0.8 keeps the sand bed (bare class) at about the lowest n of Chow (1959) for natural channels (0.025)
+  manning_multipliers: [0.8, 1.0, 1.25, 1.6, 2.0]
+  gauge_search_radius_m: 250              # gauge cell = lowest cell bed within this distance of the SENAMHI coordinates
+  warmup_h: 12                            # constant first flow before each event (not scored)
+  max_fill_gap_h: 2                       # longer gaps in the hourly inflow end the event window
+  events:
+    calibration: {start: "2023-03-07 17:00", end: "2023-03-19 00:00", score: ["2023-03-08 00:00", "2023-03-19 00:00"]}
+    validation: {start: "2023-03-24 05:00", end: "2023-03-28 10:00", score: ["2023-03-25 00:00", "2023-03-28 10:00"]}
+  # Sentinel-1 check (not used for calibration). Scenes of relative orbit 91 at 23:44 UTC (18:44 local); pre-event
+  # scenes 2, 14 and 26 February 2023 (Earth Engine COPERNICUS/S1_GRD, system:time_start).
+  sentinel1:
+    time_local: "18:44"
+    # 22 March falls in a 50 h gap of the hourly record: that run holds the CAMELS-PE daily mean of 22 March.
+    steady_dates: ["2023-03-22"]
+    steady_hours: 36
+    pre_clear_db: -13          # pixels with pre-event VV >= -16 + 3 dB, where the change rule equals VV < -16 dB
+    depth_wet_m: 0.10
+    depth_wet_sensitivity_m: [0.05, 0.30]

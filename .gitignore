@@ -1,0 +1,57 @@
+# Downloaded and derived data are rebuilt by the scripts
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# HEC-RAS / HEC-HMS results and temporary files
+*.hdf
+*.tmp
+*.bak
+*.dss
+hec/**/Backup/
+# HEC-HMS files made when the project is opened or computed (the text project files are tracked)
+hec/hms/**/*.log
+hec/hms/**/*.out
+hec/hms/**/*.access
+hec/hms/**/*.pdata
+hec/hms/**/*.sqlite
+hec/ras/**/Terrain/*.vrt
+# HEC-RAS: the project folder is rebuilt by scripts 21 and 22 (terrain, land cover, geometry with 2D tables, results)
+hec/ras/**/Terrain/
+hec/ras/**/LandCover/
+hec/ras/**/*.g0[0-9]
+hec/ras/**/*.b[0-9][0-9]
+hec/ras/**/*.bco[0-9][0-9]
+hec/ras/**/*.ic.o[0-9][0-9]
+hec/ras/**/*.x[0-9][0-9]
+hec/ras/**/*.computeMsgs.txt
+hec/ras/**/_run_*.bat
+
+# Run logs (machine-specific paths); the folder cited in docs/hms_model.md is kept
+outputs/logs/*
+!outputs/logs/before_rain_range_qc/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local settings and credentials (none are used by the repo; guard against future mistakes)
+.env
+.netrc
+.cdsapirc
+*credentials*.json
+*service-account*.json
+*.pem
+*.key
+
+# Data files outside data/ (rebuilt by the scripts); outputs/logs/before_rain_range_qc keeps its CSV on purpose
+outputs/**/*.tif
+outputs/**/*.xlsx
+outputs/**/*.gpkg
+outputs/maps/*
+!outputs/maps/.gitkeep
+
+# Local working notes (Spanish, personal paths)
+ESTADO.md

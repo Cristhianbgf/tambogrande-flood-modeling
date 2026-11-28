@@ -1,0 +1,55 @@
+Project: tambogrande_feb2024
+     Description: Event model of the Piura River basin to Tambo Grande (feb2024); built by scripts/14_build_hms_project.py
+     Version: 4.14
+     Filepath Separator: \
+     DSS File Name: tambogrande_feb2024.dss
+     Time Zone ID: America/Lima
+End:
+
+Precipitation: Thiessen_obs
+     Filename: Thiessen_obs.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Basin: Piura_Initial
+     Filename: Piura_Initial.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 06:28:05
+End:
+
+Basin: Piura_Global_v1
+     Filename: Piura_Global_v1.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 06:28:09
+End:
+
+Basin: Piura_Calibrated
+     Filename: Piura_Calibrated.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 06:28:13
+End:
+
+Basin: Piura_Calibrated_q05
+     Filename: Piura_Calibrated_q05.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 06:28:19
+End:
+
+Basin: Piura_Calibrated_q15
+     Filename: Piura_Calibrated_q15.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 06:28:25
+End:
+
+Control: Event_March2023
+     FileName: Event_March2023.control
+     Description: 
+End:
+

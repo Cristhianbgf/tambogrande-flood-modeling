@@ -1,0 +1,10 @@
+window,model,label,n_hours,NSE,KGE,PBIAS_pct,peak_obs_m3s,peak_sim_m3s,peak_error_pct,peak_time_obs,peak_time_sim,peak_timing_h
+calibration 8-19 Mar 2023,revised-2,used in calibration,265,0.8189,0.7624,2.3078,1304.9075,1156.7754,-11.3519,2023-03-15 03:00:00,2023-03-14 13:00:00,-14.0000
+seen 20-31 Mar 2023,revised-2,seen,227,0.4078,0.5416,-21.2022,1195.9068,754.0650,-36.9462,2023-03-25 07:00:00,2023-03-24 18:00:00,-13.0000
+calibration 8-19 Mar 2023,grouped-1,"older run (own rules, earlier PET), from hms_evaluation_metrics.csv",265,0.8896,0.8706,0.9106,,,0.2824,,,-15.0000
+seen 20-31 Mar 2023,grouped-1,"older run (own rules, earlier PET), from hms_evaluation_metrics.csv",227,0.4739,0.6651,-14.1296,,,-16.4478,,,-15.0000
+calibration 8-19 Mar 2023,Global_v1,"older run (own rules, earlier PET), from hms_evaluation_metrics.csv",265,0.4409,0.7111,-2.0623,,,-7.0470,,,-120.0000
+seen 20-31 Mar 2023,Global_v1,"older run (own rules, earlier PET), from hms_evaluation_metrics.csv",227,-0.1426,0.3538,-27.4015,,,-32.4289,,,3.0000
+2025 hourly vs rating curve transferred from 2023,revised-2,secondary,635,-3136.1004,-52.3897,561.0624,527.9874,34594.0292,6452.0558,2025-04-03 19:00:00,2025-04-02 06:00:00,-37.0000
+2025 hourly vs rating curve transferred from 2023,grouped-1,secondary,635,-4131.9546,-60.7909,574.9389,527.9874,44289.4880,8288.3608,2025-04-03 19:00:00,2025-04-02 09:00:00,-34.0000
+2025 hourly vs rating curve transferred from 2023,Global_v1,secondary,635,-1668.1112,-37.6168,435.2350,527.9874,18422.7781,3389.2458,2025-04-03 19:00:00,2025-04-03 03:00:00,-16.0000

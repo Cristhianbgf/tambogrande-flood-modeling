@@ -1,0 +1,20 @@
+Flow Title=steady 2023-03-22 (CAMELS-PE daily mean 208.7 m3/s)
+Program Version=7.00
+Use Restart= 0 
+Boundary Location=                ,                ,        ,        ,                ,Piura           ,                ,Upstream                        ,                                
+Interval=1HOUR
+Flow Hydrograph= 38 
+  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70
+  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70
+  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70
+  208.70  208.70  208.70  208.70  208.70  208.70  208.70  208.70
+Stage Hydrograph TW Check=0
+Flow Hydrograph Slope= 0.000382 
+DSS Path=
+Use DSS=False
+Use Fixed Start Time=False
+Fixed Start Date/Time=,
+Is Critical Boundary=False
+Critical Boundary Flow=
+Boundary Location=                ,                ,        ,        ,                ,Piura           ,                ,Downstream                      ,                                
+Friction Slope=0.000382,0

@@ -1,0 +1,231 @@
+Meteorology: Met_S2017
+     Description: Thiessen hourly rain and TerraClimate PET, season 2017
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Version: 4.14
+     Unit System: Metric
+     Set Missing Data to Default: Yes
+     Precipitation Method: Specified Average
+     Air Temperature Method: None
+     Atmospheric Pressure Method: None
+     Dew Point Method: None
+     Wind Speed Method: None
+     Shortwave Radiation Method: None
+     Longwave Radiation Method: None
+     Snowmelt Method: None
+     Evapotranspiration Method: Monthly Evaporation
+     Use Basin Model: Piura_R2_S2017
+     Use Basin Model: Piura_R2q05_S2017
+     Use Basin Model: Piura_R2q20_S2017
+     Use Basin Model: Piura_G1_S2017
+     Use Basin Model: Piura_GV1_S2017
+End:
+
+Precip Method Parameters: Specified Average
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Allow Depth Override: No
+End:
+
+Evapotranspiration Method Parameters: Monthly Evaporation
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+End:
+
+Subbasin: SB_Hacienda_Barrios
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Gage: P_SB_Hacienda_Barrios_S2017
+
+     Begin Et: Monthly Evaporation
+     Pan Evaporation: 85.916
+     Pan Evaporation: 80.134
+     Pan Evaporation: 86.682
+     Pan Evaporation: 95.291
+     Pan Evaporation: 94.941
+     Pan Evaporation: 94.941
+     Pan Evaporation: 94.941
+     Pan Evaporation: 94.941
+     Pan Evaporation: 94.941
+     Pan Evaporation: 94.941
+     Pan Evaporation: 118.935
+     Pan Evaporation: 102.688
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     End Et:
+End:
+
+Subbasin: SB_Tambo_Grande
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Gage: P_SB_Tambo_Grande_S2017
+
+     Begin Et: Monthly Evaporation
+     Pan Evaporation: 113.973
+     Pan Evaporation: 102.179
+     Pan Evaporation: 102.779
+     Pan Evaporation: 120.823
+     Pan Evaporation: 118.418667
+     Pan Evaporation: 118.418667
+     Pan Evaporation: 118.418667
+     Pan Evaporation: 118.418667
+     Pan Evaporation: 118.418667
+     Pan Evaporation: 118.418667
+     Pan Evaporation: 135.369
+     Pan Evaporation: 135.389
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     End Et:
+End:
+
+Subbasin: SB_Salitral
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Gage: P_SB_Salitral_S2017
+
+     Begin Et: Monthly Evaporation
+     Pan Evaporation: 96.64
+     Pan Evaporation: 88.333
+     Pan Evaporation: 92.391
+     Pan Evaporation: 104.973
+     Pan Evaporation: 103.511333
+     Pan Evaporation: 103.511333
+     Pan Evaporation: 103.511333
+     Pan Evaporation: 103.511333
+     Pan Evaporation: 103.511333
+     Pan Evaporation: 103.511333
+     Pan Evaporation: 125.932
+     Pan Evaporation: 112.799
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     End Et:
+End:
+
+Subbasin: SB_Nacara
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Gage: P_SB_Nacara_S2017
+
+     Begin Et: Monthly Evaporation
+     Pan Evaporation: 108.44
+     Pan Evaporation: 98.844
+     Pan Evaporation: 100.566
+     Pan Evaporation: 117.425
+     Pan Evaporation: 113.890167
+     Pan Evaporation: 113.890167
+     Pan Evaporation: 113.890167
+     Pan Evaporation: 113.890167
+     Pan Evaporation: 113.890167
+     Pan Evaporation: 113.890167
+     Pan Evaporation: 131.556
+     Pan Evaporation: 126.51
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     End Et:
+End:
+
+Subbasin: SB_Corral_del_Medio
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Gage: P_SB_Corral_del_Medio_S2017
+
+     Begin Et: Monthly Evaporation
+     Pan Evaporation: 93.022
+     Pan Evaporation: 85.467
+     Pan Evaporation: 90.355
+     Pan Evaporation: 102.544
+     Pan Evaporation: 101.049
+     Pan Evaporation: 101.049
+     Pan Evaporation: 101.049
+     Pan Evaporation: 101.049
+     Pan Evaporation: 101.049
+     Pan Evaporation: 101.049
+     Pan Evaporation: 123.589
+     Pan Evaporation: 111.317
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     End Et:
+End:
+
+Subbasin: SB_San_Pedro
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:56
+     Gage: P_SB_San_Pedro_S2017
+
+     Begin Et: Monthly Evaporation
+     Pan Evaporation: 96.897
+     Pan Evaporation: 87.766
+     Pan Evaporation: 91.809
+     Pan Evaporation: 106.414
+     Pan Evaporation: 104.334
+     Pan Evaporation: 104.334
+     Pan Evaporation: 104.334
+     Pan Evaporation: 104.334
+     Pan Evaporation: 104.334
+     Pan Evaporation: 104.334
+     Pan Evaporation: 125.855
+     Pan Evaporation: 117.263
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     Evapotranspiration Coefficient: 1.0
+     End Et:
+End:

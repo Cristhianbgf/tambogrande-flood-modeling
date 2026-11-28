@@ -1,0 +1,1365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RunResults>
+  <RunName>G1_S2017</RunName>
+  <Description>grouped revision 1 ('Calibrated'), season 2017, start 1 January, Recession baseflow</Description>
+  <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+  <StartTime>1 January 2017, 00:00</StartTime>
+  <EndTime>1 May 2017, 00:00</EndTime>
+  <BasinElement name="SB_Nacara" type="Subbasin">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <SubbasinArea area="2578.0744" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="2578.0744" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/PRECIP-INC//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/PRECIP-CUM//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Reference ET" displayString="Reference Evapotranspiration" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/ET-REFERENCE//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Excess" displayString="Canopy Overflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/EXCESS-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Potential ET" displayString="Potential Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/ET-POTENTIAL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy ET" displayString="Canopy Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/ET-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Storage" displayString="Canopy Storage" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/STORAGE-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/INFILTRATION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Percolation" displayString="Soil Percolation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/PERC-SOIL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Moisture Deficit" displayString="Moisture Deficit" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/MOISTURE DEFICIT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Saturation Fraction" displayString="Saturation Fraction" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/SATURATION FRACTION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/PRECIP-EXCESS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/PRECIP-EXCESS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/PRECIP-LOSS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/PRECIP-LOSS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/FLOW-DIRECT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Nacara/FLOW-BASE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.3716861" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="21 January 2017, 19:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="2005.0192548" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 02:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="1415482169.2756119" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="549.0462840" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="136.4802070" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="1941.0467479" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="26 March 2017, 02:00" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="1056879631.9090166" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="409.9492365" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="101.9015038" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.1913599" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="28 January 2017, 05:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="157.3954876" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="5 April 2017, 19:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="358602537.3665965" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="139.0970475" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="34.5787033" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="23.3275468" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="28 February 2017, 20:00" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="1606.6363144" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="4142027952.2904916" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="8.0658868" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="31 January 2017, 19:00" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="1196.6712408" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="3085107491.1977887" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="19.1510131" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="28 February 2017, 20:00" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="409.9650736" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="1056920461.0926926" units="M3" />
+      <StatisticMeasure type="Moisture Deficit Maximum" displayString="Maximum Moisture Deficit" value="133.3022050" units="MM" />
+      <StatisticMeasure type="Moisture Deficit Maximum Time" displayString="Time of Maximum Moisture Deficit" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Moisture Deficit Total" displayString="Moisture Deficit Total" value="90112.2507074" units="MM" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="SB_Tambo_Grande" type="Subbasin">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <SubbasinArea area="1752.1473" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="1752.1473" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/PRECIP-INC//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/PRECIP-CUM//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Reference ET" displayString="Reference Evapotranspiration" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/ET-REFERENCE//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Excess" displayString="Canopy Overflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/EXCESS-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Potential ET" displayString="Potential Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/ET-POTENTIAL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy ET" displayString="Canopy Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/ET-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Storage" displayString="Canopy Storage" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/STORAGE-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/INFILTRATION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Percolation" displayString="Soil Percolation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/PERC-SOIL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Moisture Deficit" displayString="Moisture Deficit" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/MOISTURE DEFICIT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Saturation Fraction" displayString="Saturation Fraction" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/SATURATION FRACTION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/PRECIP-EXCESS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/PRECIP-EXCESS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/PRECIP-LOSS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/PRECIP-LOSS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/FLOW-DIRECT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Tambo_Grande/FLOW-BASE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.2541968" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="21 January 2017, 18:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="836.4666650" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 12:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="987017318.6812599" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="563.3186883" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="95.1667556" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="832.3393323" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="26 March 2017, 12:00" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="887072949.5168378" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="506.2776112" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="85.5290653" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0883639" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="7 February 2017, 09:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="49.8534209" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="5 April 2017, 19:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="99944369.1644210" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="57.0410771" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="9.6376903" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="35.5875522" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="31 January 2017, 19:00" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="1601.6032887" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="2806244877.9627934" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="35.1411420" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="31 January 2017, 19:00" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="1095.3134122" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="1919150437.8537860" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="21.0553114" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="25 March 2017, 17:00" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="506.2898765" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="887094440.1089997" units="M3" />
+      <StatisticMeasure type="Moisture Deficit Maximum" displayString="Maximum Moisture Deficit" value="133.3022050" units="MM" />
+      <StatisticMeasure type="Moisture Deficit Maximum Time" displayString="Time of Maximum Moisture Deficit" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Moisture Deficit Total" displayString="Moisture Deficit Total" value="90261.4975808" units="MM" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="SB_Salitral" type="Subbasin">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <SubbasinArea area="1150.325" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="1150.325" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/PRECIP-INC//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/PRECIP-CUM//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Reference ET" displayString="Reference Evapotranspiration" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/ET-REFERENCE//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Excess" displayString="Canopy Overflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/EXCESS-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Potential ET" displayString="Potential Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/ET-POTENTIAL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy ET" displayString="Canopy Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/ET-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Storage" displayString="Canopy Storage" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/STORAGE-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/INFILTRATION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Percolation" displayString="Soil Percolation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/PERC-SOIL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Moisture Deficit" displayString="Moisture Deficit" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/MOISTURE DEFICIT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Saturation Fraction" displayString="Saturation Fraction" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/SATURATION FRACTION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/PRECIP-EXCESS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/PRECIP-EXCESS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/PRECIP-LOSS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/PRECIP-LOSS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/FLOW-DIRECT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Salitral/FLOW-BASE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.1358342" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="1 February 2017, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="260.5905822" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="9 March 2017, 16:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="788665991.2897020" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="685.6027569" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="76.0480582" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="260.5893512" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="9 March 2017, 16:00" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="780092969.1993037" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="678.1500612" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="75.2207208" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0000237" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="16 April 2017, 04:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="9.8119380" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="19 April 2017, 06:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="8573022.0903988" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="7.4526956" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="0.8273374" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="23.2963668" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="7 March 2017, 23:00" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="1539.7563898" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="1771220269.0672078" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="5.7036806" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="1 February 2017, 16:00" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="853.9731604" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="982346675.7539968" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="21.6948716" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="7 March 2017, 23:00" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="685.7832294" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="788873593.3132122" units="M3" />
+      <StatisticMeasure type="Moisture Deficit Maximum" displayString="Maximum Moisture Deficit" value="133.3022050" units="MM" />
+      <StatisticMeasure type="Moisture Deficit Maximum Time" displayString="Time of Maximum Moisture Deficit" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Moisture Deficit Total" displayString="Moisture Deficit Total" value="73535.4176928" units="MM" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="SB_Hacienda_Barrios" type="Subbasin">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <SubbasinArea area="423.1179" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="423.1179" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/PRECIP-INC//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/PRECIP-CUM//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Reference ET" displayString="Reference Evapotranspiration" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/ET-REFERENCE//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Excess" displayString="Canopy Overflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/EXCESS-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Potential ET" displayString="Potential Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/ET-POTENTIAL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy ET" displayString="Canopy Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/ET-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Storage" displayString="Canopy Storage" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/STORAGE-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/INFILTRATION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Percolation" displayString="Soil Percolation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/PERC-SOIL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Moisture Deficit" displayString="Moisture Deficit" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/MOISTURE DEFICIT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Saturation Fraction" displayString="Saturation Fraction" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/SATURATION FRACTION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/PRECIP-EXCESS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/PRECIP-EXCESS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/PRECIP-LOSS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/PRECIP-LOSS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/FLOW-DIRECT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Hacienda_Barrios/FLOW-BASE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0371909" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30 January 2017, 19:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="80.6301530" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="11 February 2017, 10:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="63441322.8558957" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="149.9376955" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="6.1178150" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="80.6168970" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="11 February 2017, 10:00" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="34223962.3996621" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="80.8851679" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="3.2998021" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0097062" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="14 February 2017, 09:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="6.0099902" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="2 April 2017, 13:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="29217360.4562337" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="69.0525276" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="2.8180130" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="13.8569949" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="21 January 2017, 23:00" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="497.0747137" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="210321209.0026635" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="13.8208143" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="21 January 2017, 23:00" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="416.1574259" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="176083656.1372614" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="12.2557759" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="8 April 2017, 01:00" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="80.9172877" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="34237552.8654018" units="M3" />
+      <StatisticMeasure type="Moisture Deficit Maximum" displayString="Maximum Moisture Deficit" value="150.7436150" units="MM" />
+      <StatisticMeasure type="Moisture Deficit Maximum Time" displayString="Time of Maximum Moisture Deficit" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Moisture Deficit Total" displayString="Moisture Deficit Total" value="103731.1575529" units="MM" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="SB_Corral_del_Medio" type="Subbasin">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <SubbasinArea area="332.4732" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="332.4732" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/PRECIP-INC//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/PRECIP-CUM//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Reference ET" displayString="Reference Evapotranspiration" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/ET-REFERENCE//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Excess" displayString="Canopy Overflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/EXCESS-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Potential ET" displayString="Potential Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/ET-POTENTIAL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy ET" displayString="Canopy Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/ET-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Storage" displayString="Canopy Storage" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/STORAGE-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/INFILTRATION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Percolation" displayString="Soil Percolation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/PERC-SOIL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Moisture Deficit" displayString="Moisture Deficit" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/MOISTURE DEFICIT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Saturation Fraction" displayString="Saturation Fraction" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/SATURATION FRACTION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/PRECIP-EXCESS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/PRECIP-EXCESS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/PRECIP-LOSS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/PRECIP-LOSS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/FLOW-DIRECT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_Corral_del_Medio/FLOW-BASE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0310629" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 February 2017, 14:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="145.7317457" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 07:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="208912255.2877694" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="628.3581813" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="20.1448966" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="144.3250256" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="26 March 2017, 07:00" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="184707408.6889800" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="555.5557822" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="17.8093195" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0129016" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="6 February 2017, 20:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="10.0294203" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="1 May 2017, 00:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="24204846.5987895" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="72.8023991" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="2.3355771" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="22.9787951" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="25 March 2017, 21:00" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="1237.4120349" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="411406338.9695857" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="6.5242827" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="22 January 2017, 14:00" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="681.2124154" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="226484871.6199642" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="21.9115989" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="25 March 2017, 21:00" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="556.1996195" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="184921467.3496217" units="M3" />
+      <StatisticMeasure type="Moisture Deficit Maximum" displayString="Maximum Moisture Deficit" value="150.7436150" units="MM" />
+      <StatisticMeasure type="Moisture Deficit Maximum Time" displayString="Time of Maximum Moisture Deficit" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Moisture Deficit Total" displayString="Moisture Deficit Total" value="76893.7212353" units="MM" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="SB_San_Pedro" type="Subbasin">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <SubbasinArea area="157.2695" units="KM2" />
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="157.2695" units="KM2" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Incremental Precip" displayString="Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/PRECIP-INC//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Precip" displayString="Cumulative Precipitation" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/PRECIP-CUM//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Reference ET" displayString="Reference Evapotranspiration" />
+        <DssFileName>Met_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/ET-REFERENCE//1HOUR/MET:Met_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Excess" displayString="Canopy Overflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/EXCESS-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Potential ET" displayString="Potential Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/ET-POTENTIAL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy ET" displayString="Canopy Evapotranspiration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/ET-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Canopy Storage" displayString="Canopy Storage" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/STORAGE-CANOPY//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Infiltration" displayString="Soil Infiltration" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/INFILTRATION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Percolation" displayString="Soil Percolation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/PERC-SOIL//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Moisture Deficit" displayString="Moisture Deficit" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/MOISTURE DEFICIT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Soil Saturation Fraction" displayString="Saturation Fraction" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/SATURATION FRACTION//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Excess" displayString="Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/PRECIP-EXCESS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Excess" displayString="Cumulative Excess Precipitation" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/PRECIP-EXCESS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Precip Loss" displayString="Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/PRECIP-LOSS//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Loss" displayString="Cumulative Precipitation Loss" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/PRECIP-LOSS-CUM//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Direct Runoff" displayString="Direct Runoff" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/FLOW-DIRECT//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Baseflow" displayString="Baseflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//SB_San_Pedro/FLOW-BASE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="0.0000000" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="0.0000000" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0166555" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30 January 2017, 21:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="147.7071120" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="18 March 2017, 05:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="217438213.7311851" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="1382.5834871" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="20.9660777" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum" displayString="Minimum Direct Flow" value="0.0000000" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Minimum Time" displayString="Time of Minimum Direct Flow" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Direct Flow Maximum" displayString="Maximum Direct Flow" value="145.6927523" units="M3/S" />
+      <StatisticMeasure type="Direct Flow Maximum Time" displayString="Time of Maximum Direct Flow" value="26 February 2017, 06:00" />
+      <StatisticMeasure type="Direct Flow Volume" displayString="Direct Flow Volume" value="183454719.5650199" units="M3" />
+      <StatisticMeasure type="Direct Flow Depth" displayString="Direct Flow Depth" value="1166.4990323" units="MM" />
+      <StatisticMeasure type="Direct Flow Average" displayString="Direct Flow Average" value="17.6882121" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum" displayString="Minimum Baseflow" value="0.0053456" units="M3/S" />
+      <StatisticMeasure type="Baseflow Minimum Time" displayString="Time of Minimum Baseflow" value="6 February 2017, 16:00" />
+      <StatisticMeasure type="Baseflow Maximum" displayString="Maximum Baseflow" value="11.0354639" units="M3/S" />
+      <StatisticMeasure type="Baseflow Maximum Time" displayString="Time of Maximum Baseflow" value="13 April 2017, 08:00" />
+      <StatisticMeasure type="Baseflow Volume" displayString="Baseflow Volume" value="33983494.1661656" units="M3" />
+      <StatisticMeasure type="Baseflow Depth" displayString="Baseflow Depth" value="216.0844548" units="MM" />
+      <StatisticMeasure type="Baseflow Average" displayString="Baseflow Average" value="3.2778655" units="M3/S" />
+      <StatisticMeasure type="Precipitation Maximum" displayString="Maximum Precipitation" value="55.6068706" units="MM" />
+      <StatisticMeasure type="Precipitation Maximum Time" displayString="Time of Maximum Precipitation" value="25 February 2017, 21:00" />
+      <StatisticMeasure type="Precipitation Total" displayString="Precipitation Total" value="1931.3122025" units="MM" />
+      <StatisticMeasure type="Precipitation Volume" displayString="Precipitation Volume" value="303736504.4280915" units="M3" />
+      <StatisticMeasure type="Loss Maximum" displayString="Maximum Loss" value="16.2016914" units="MM" />
+      <StatisticMeasure type="Loss Maximum Time" displayString="Time of Maximum Loss" value="21 January 2017, 21:00" />
+      <StatisticMeasure type="Loss Total" displayString="Loss Total" value="764.7088882" units="MM" />
+      <StatisticMeasure type="Loss Volume" displayString="Loss Volume" value="120265384.4856473" units="M3" />
+      <StatisticMeasure type="Excess Maximum" displayString="Maximum Excess" value="54.5373722" units="MM" />
+      <StatisticMeasure type="Excess Maximum Time" displayString="Time of Maximum Excess" value="25 February 2017, 21:00" />
+      <StatisticMeasure type="Excess Total" displayString="Excess Total" value="1166.6033143" units="MM" />
+      <StatisticMeasure type="Excess Volume" displayString="Excess Volume" value="183471119.9424443" units="M3" />
+      <StatisticMeasure type="Moisture Deficit Maximum" displayString="Maximum Moisture Deficit" value="150.7436150" units="MM" />
+      <StatisticMeasure type="Moisture Deficit Maximum Time" displayString="Time of Maximum Moisture Deficit" value="1 January 2017, 00:00" />
+      <StatisticMeasure type="Moisture Deficit Total" displayString="Moisture Deficit Total" value="77058.1766897" units="MM" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J_San_Pedro" type="Junction">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>Yes</IsComputationPoint>
+    <DrainageArea area="157.2695" units="KM2" />
+    <FlowLink upstreamName="SB_San_Pedro" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_San_Pedro/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_San_Pedro/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_San_Pedro/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0166555" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30 January 2017, 21:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="147.7071120" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="18 March 2017, 05:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="217438213.7311851" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="1382.5834871" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="20.9660777" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0166555" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30 January 2017, 21:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="147.7071120" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="18 March 2017, 05:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="217438213.7311851" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="1382.5834871" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="20.9660777" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J_Corral_del_Medio" type="Junction">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>Yes</IsComputationPoint>
+    <DrainageArea area="332.4732" units="KM2" />
+    <FlowLink upstreamName="SB_Corral_del_Medio" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Corral_del_Medio/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Corral_del_Medio/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Corral_del_Medio/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0310629" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 February 2017, 14:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="145.7317457" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="26 March 2017, 07:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="208912255.2877694" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="628.3581813" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="20.1448966" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0310629" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 February 2017, 14:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="145.7317457" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 07:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="208912255.2877694" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="628.3581813" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="20.1448966" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J_Hacienda_Barrios" type="Junction">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>Yes</IsComputationPoint>
+    <DrainageArea area="423.1179" units="KM2" />
+    <FlowLink upstreamName="SB_Hacienda_Barrios" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Hacienda_Barrios/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Hacienda_Barrios/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Hacienda_Barrios/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0371909" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30 January 2017, 19:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="80.6301530" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="11 February 2017, 10:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="63441322.8558957" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="149.9376955" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="6.1178150" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0371909" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30 January 2017, 19:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="80.6301530" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="11 February 2017, 10:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="63441322.8558957" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="149.9376955" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="6.1178150" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J_Salitral" type="Junction">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>Yes</IsComputationPoint>
+    <DrainageArea area="1150.325" units="KM2" />
+    <FlowLink upstreamName="SB_Salitral" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Salitral/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Salitral/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Salitral/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.1358342" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 February 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="260.5905822" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="9 March 2017, 16:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="788665991.2897020" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="685.6027569" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="76.0480582" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.1358342" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="1 February 2017, 00:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="260.5905822" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="9 March 2017, 16:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="788665991.2897020" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="685.6027569" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="76.0480582" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J_Nacara" type="Junction">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>Yes</IsComputationPoint>
+    <DrainageArea area="4641.2600" units="KM2" />
+    <FlowLink upstreamName="SB_Nacara" />
+    <FlowLink upstreamName="R_Corral_del_Medio_to_Nacara" />
+    <FlowLink upstreamName="R_Salitral_to_Nacara" />
+    <FlowLink upstreamName="R_Hacienda_Barrios_to_Nacara" />
+    <FlowLink upstreamName="R_San_Pedro_to_Nacara" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Nacara/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Nacara/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Nacara/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.8361683" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30 January 2017, 20:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="2186.7700977" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="26 March 2017, 02:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="2691513326.5656280" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="579.9100517" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="259.5244241" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.8361683" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="30 January 2017, 20:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="2186.7700977" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 02:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="2691513326.5656280" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="579.9100517" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="259.5244241" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="J_Tambo_Grande" type="Junction">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>Yes</IsComputationPoint>
+    <DrainageArea area="6393.4073" units="KM2" />
+    <FlowLink upstreamName="SB_Tambo_Grande" />
+    <FlowLink upstreamName="R_Nacara_to_Tambo_Grande" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Tambo_Grande/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Tambo_Grande/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//J_Tambo_Grande/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="1.1182902" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="21 January 2017, 06:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="3008.3849953" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="26 March 2017, 11:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="3675829296.4431787" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="574.9405792" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="354.4321373" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="1.1182902" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="21 January 2017, 06:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="3008.3849953" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 11:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="3675829296.4431787" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="574.9405792" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="354.4321373" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R_Corral_del_Medio_to_Nacara" type="Reach">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="332.4732" units="KM2" />
+    <FlowLink upstreamName="J_Corral_del_Medio" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Corral_del_Medio_to_Nacara/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Corral_del_Medio_to_Nacara/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Corral_del_Medio_to_Nacara/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0310629" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="8 February 2017, 14:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="145.7317457" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="26 March 2017, 07:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="208912255.2877694" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="628.3581813" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="20.1448966" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0310948" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="8 February 2017, 22:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="145.6592963" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 15:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="208559693.7999211" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="627.2977605" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="20.1109809" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R_Salitral_to_Nacara" type="Reach">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="1150.325" units="KM2" />
+    <FlowLink upstreamName="J_Salitral" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Salitral_to_Nacara/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Salitral_to_Nacara/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Salitral_to_Nacara/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.1358342" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="1 February 2017, 00:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="260.5905822" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="9 March 2017, 16:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="788665991.2897020" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="685.6027569" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="76.0480582" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.1358635" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="1 February 2017, 12:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="260.4719411" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="10 March 2017, 03:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="786958847.6838382" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="684.1187036" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="75.8846363" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R_Hacienda_Barrios_to_Nacara" type="Reach">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="423.1179" units="KM2" />
+    <FlowLink upstreamName="J_Hacienda_Barrios" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Hacienda_Barrios_to_Nacara/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Hacienda_Barrios_to_Nacara/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Hacienda_Barrios_to_Nacara/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0371909" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30 January 2017, 19:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="80.6301530" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="11 February 2017, 10:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="63441322.8558957" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="149.9376955" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="6.1178150" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0372128" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="31 January 2017, 10:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="80.6086706" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="12 February 2017, 01:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="63182318.4293988" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="149.3255625" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="6.0929036" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R_San_Pedro_to_Nacara" type="Reach">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="157.2695" units="KM2" />
+    <FlowLink upstreamName="J_San_Pedro" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_San_Pedro_to_Nacara/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_San_Pedro_to_Nacara/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_San_Pedro_to_Nacara/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.0166555" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30 January 2017, 21:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="147.7071120" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="18 March 2017, 05:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="217438213.7311851" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="1382.5834871" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="20.9660777" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.0166614" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="31 January 2017, 01:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="147.3976595" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="18 March 2017, 10:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="217330297.3768494" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="1381.8972997" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="20.9556962" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+  <BasinElement name="R_Nacara_to_Tambo_Grande" type="Reach">
+    <ExecutionTime>27 November 2026, 08:13:39</ExecutionTime>
+    <UnitSystem>SI</UnitSystem>
+    <IsComputationPoint>No</IsComputationPoint>
+    <DrainageArea area="4641.2600" units="KM2" />
+    <FlowLink upstreamName="J_Nacara" />
+    <Hydrology>
+      <TimeSeries>
+        <TimeSeriesType type="Outflow" displayString="Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Nacara_to_Tambo_Grande/FLOW//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Cumulative Outflow" displayString="Cumulative Outflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Nacara_to_Tambo_Grande/FLOW-CUMULATIVE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+      <TimeSeries>
+        <TimeSeriesType type="Combined Inflow" displayString="Combined Inflow" />
+        <DssFileName>G1_S2017.dss</DssFileName>
+        <DssPathname>//R_Nacara_to_Tambo_Grande/FLOW-COMBINE//1HOUR/RUN:G1_S2017/</DssPathname>
+      </TimeSeries>
+    </Hydrology>
+    <Sediment />
+    <Statistics>
+      <StatisticMeasure type="Inflow Minimum" displayString="Minimum Inflow" value="0.8361683" units="M3/S" />
+      <StatisticMeasure type="Inflow Minimum Time" displayString="Time of Minimum Inflow" value="30 January 2017, 20:00" />
+      <StatisticMeasure type="Inflow Maximum" displayString="Maximum Inflow" value="2186.7700977" units="M3/S" />
+      <StatisticMeasure type="Inflow Maximum Time" displayString="Time of Maximum Inflow" value="26 March 2017, 02:00" />
+      <StatisticMeasure type="Inflow Volume" displayString="Inflow Volume" value="2691513326.5656280" units="M3" />
+      <StatisticMeasure type="Inflow Depth" displayString="Inflow Depth" value="579.9100517" units="MM" />
+      <StatisticMeasure type="Inflow Average" displayString="Inflow Average" value="259.5244241" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum" displayString="Minimum Outflow" value="0.8380097" units="M3/S" />
+      <StatisticMeasure type="Outflow Minimum Time" displayString="Time of Minimum Outflow" value="31 January 2017, 04:00" />
+      <StatisticMeasure type="Outflow Maximum" displayString="Maximum Outflow" value="2180.3840954" units="M3/S" />
+      <StatisticMeasure type="Outflow Maximum Time" displayString="Time of Maximum Outflow" value="26 March 2017, 10:00" />
+      <StatisticMeasure type="Outflow Volume" displayString="Outflow Volume" value="2688811977.7619247" units="M3" />
+      <StatisticMeasure type="Outflow Depth" displayString="Outflow Depth" value="579.3280225" units="MM" />
+      <StatisticMeasure type="Outflow Average" displayString="Outflow Average" value="259.2653817" units="M3/S" />
+    </Statistics>
+  </BasinElement>
+</RunResults>
+

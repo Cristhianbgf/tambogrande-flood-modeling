@@ -1,0 +1,522 @@
+Run: R2_S2016
+     Description: revision 2, season 2016; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2_S2016.log
+     DSS File: R2_S2016.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:07
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:12:12
+     Basin: Piura_R2_S2016
+     Precip: Met_S2016
+     Control: Spinup_S2016
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q05_S2016
+     Description: revision 2, season 2016; initial flow x0.5; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q05_S2016.log
+     DSS File: R2q05_S2016.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:08
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:12:42
+     Basin: Piura_R2q05_S2016
+     Precip: Met_S2016
+     Control: Spinup_S2016
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q20_S2016
+     Description: revision 2, season 2016; initial flow x2; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q20_S2016.log
+     DSS File: R2q20_S2016.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:08
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:12:46
+     Basin: Piura_R2q20_S2016
+     Precip: Met_S2016
+     Control: Spinup_S2016
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: G1_S2016
+     Description: grouped revision 1 ('Calibrated'), season 2016, start 1 January, Recession baseflow
+     Log File: G1_S2016.log
+     DSS File: G1_S2016.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:08
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:12:50
+     Basin: Piura_G1_S2016
+     Precip: Met_S2016
+     Control: Jan1_S2016
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: GV1_S2016
+     Description: Global_v1 (revision 1), season 2016, start 1 January, Recession baseflow
+     Log File: GV1_S2016.log
+     DSS File: GV1_S2016.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:08
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:12:53
+     Basin: Piura_GV1_S2016
+     Precip: Met_S2016
+     Control: Jan1_S2016
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2_S2017
+     Description: revision 2, season 2017; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2_S2017.log
+     DSS File: R2_S2017.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:08
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:12:56
+     Basin: Piura_R2_S2017
+     Precip: Met_S2017
+     Control: Spinup_S2017
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q05_S2017
+     Description: revision 2, season 2017; initial flow x0.5; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q05_S2017.log
+     DSS File: R2q05_S2017.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:08
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:13:31
+     Basin: Piura_R2q05_S2017
+     Precip: Met_S2017
+     Control: Spinup_S2017
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q20_S2017
+     Description: revision 2, season 2017; initial flow x2; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q20_S2017.log
+     DSS File: R2q20_S2017.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:09
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:13:35
+     Basin: Piura_R2q20_S2017
+     Precip: Met_S2017
+     Control: Spinup_S2017
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: G1_S2017
+     Description: grouped revision 1 ('Calibrated'), season 2017, start 1 January, Recession baseflow
+     Log File: G1_S2017.log
+     DSS File: G1_S2017.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:09
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:13:39
+     Basin: Piura_G1_S2017
+     Precip: Met_S2017
+     Control: Jan1_S2017
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: GV1_S2017
+     Description: Global_v1 (revision 1), season 2017, start 1 January, Recession baseflow
+     Log File: GV1_S2017.log
+     DSS File: GV1_S2017.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:09
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:13:41
+     Basin: Piura_GV1_S2017
+     Precip: Met_S2017
+     Control: Jan1_S2017
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2_S2018
+     Description: revision 2, season 2018; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2_S2018.log
+     DSS File: R2_S2018.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:09
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:13:44
+     Basin: Piura_R2_S2018
+     Precip: Met_S2018
+     Control: Spinup_S2018
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q05_S2018
+     Description: revision 2, season 2018; initial flow x0.5; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q05_S2018.log
+     DSS File: R2q05_S2018.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:09
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:14:19
+     Basin: Piura_R2q05_S2018
+     Precip: Met_S2018
+     Control: Spinup_S2018
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q20_S2018
+     Description: revision 2, season 2018; initial flow x2; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q20_S2018.log
+     DSS File: R2q20_S2018.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:09
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:14:23
+     Basin: Piura_R2q20_S2018
+     Precip: Met_S2018
+     Control: Spinup_S2018
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: G1_S2018
+     Description: grouped revision 1 ('Calibrated'), season 2018, start 1 January, Recession baseflow
+     Log File: G1_S2018.log
+     DSS File: G1_S2018.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:10
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:14:26
+     Basin: Piura_G1_S2018
+     Precip: Met_S2018
+     Control: Jan1_S2018
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: GV1_S2018
+     Description: Global_v1 (revision 1), season 2018, start 1 January, Recession baseflow
+     Log File: GV1_S2018.log
+     DSS File: GV1_S2018.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:10
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:14:30
+     Basin: Piura_GV1_S2018
+     Precip: Met_S2018
+     Control: Jan1_S2018
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2_S2019
+     Description: revision 2, season 2019; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2_S2019.log
+     DSS File: R2_S2019.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:10
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:14:33
+     Basin: Piura_R2_S2019
+     Precip: Met_S2019
+     Control: Spinup_S2019
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q05_S2019
+     Description: revision 2, season 2019; initial flow x0.5; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q05_S2019.log
+     DSS File: R2q05_S2019.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:10
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:15:07
+     Basin: Piura_R2q05_S2019
+     Precip: Met_S2019
+     Control: Spinup_S2019
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q20_S2019
+     Description: revision 2, season 2019; initial flow x2; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q20_S2019.log
+     DSS File: R2q20_S2019.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:10
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:15:10
+     Basin: Piura_R2q20_S2019
+     Precip: Met_S2019
+     Control: Spinup_S2019
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: G1_S2019
+     Description: grouped revision 1 ('Calibrated'), season 2019, start 1 January, Recession baseflow
+     Log File: G1_S2019.log
+     DSS File: G1_S2019.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:10
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:15:14
+     Basin: Piura_G1_S2019
+     Precip: Met_S2019
+     Control: Jan1_S2019
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: GV1_S2019
+     Description: Global_v1 (revision 1), season 2019, start 1 January, Recession baseflow
+     Log File: GV1_S2019.log
+     DSS File: GV1_S2019.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:11
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:15:19
+     Basin: Piura_GV1_S2019
+     Precip: Met_S2019
+     Control: Jan1_S2019
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2_S2025
+     Description: revision 2, season 2025; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2_S2025.log
+     DSS File: R2_S2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:11
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:15:22
+     Basin: Piura_R2_S2025
+     Precip: Met_S2025
+     Control: Spinup_S2025
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q05_S2025
+     Description: revision 2, season 2025; initial flow x0.5; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q05_S2025.log
+     DSS File: R2q05_S2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:11
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:15:54
+     Basin: Piura_R2q05_S2025
+     Precip: Met_S2025
+     Control: Spinup_S2025
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2q20_S2025
+     Description: revision 2, season 2025; initial flow x2; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2q20_S2025.log
+     DSS File: R2q20_S2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:11
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:15:57
+     Basin: Piura_R2q20_S2025
+     Precip: Met_S2025
+     Control: Spinup_S2025
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: G1_S2025
+     Description: grouped revision 1 ('Calibrated'), season 2025, start 1 January, Recession baseflow
+     Log File: G1_S2025.log
+     DSS File: G1_S2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:11
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:16:02
+     Basin: Piura_G1_S2025
+     Precip: Met_S2025
+     Control: Jan1_S2025
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: GV1_S2025
+     Description: Global_v1 (revision 1), season 2025, start 1 January, Recession baseflow
+     Log File: GV1_S2025.log
+     DSS File: GV1_S2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:11
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:16:06
+     Basin: Piura_GV1_S2025
+     Precip: Met_S2025
+     Control: Jan1_S2025
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2_S2023
+     Description: revision 2, season 2023; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2_S2023.log
+     DSS File: R2_S2023.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:11
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:16:09
+     Basin: Piura_R2_S2023
+     Precip: Met_S2023
+     Control: Spinup_S2023
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: R2_S2024
+     Description: revision 2, season 2024; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Log File: R2_S2024.log
+     DSS File: R2_S2024.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:12
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:16:20
+     Basin: Piura_R2_S2024
+     Precip: Met_S2024
+     Control: Spinup_S2024
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: G1_S2024
+     Description: grouped revision 1 ('Calibrated'), season 2024, start 1 January, Recession baseflow
+     Log File: G1_S2024.log
+     DSS File: G1_S2024.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:12
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:16:42
+     Basin: Piura_G1_S2024
+     Precip: Met_S2024
+     Control: Jan1_S2024
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: GV1_S2024
+     Description: Global_v1 (revision 1), season 2024, start 1 January, Recession baseflow
+     Log File: GV1_S2024.log
+     DSS File: GV1_S2024.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:12
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 08:16:45
+     Basin: Piura_GV1_S2024
+     Precip: Met_S2024
+     Control: Jan1_S2024
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+

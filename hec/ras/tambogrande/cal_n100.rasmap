@@ -1,0 +1,14 @@
+<RASMapper>
+  <Version>2.0.0</Version>
+  <RASProjectionFilename Filename=".\tambogrande.projection.prj" />
+  <Geometries>
+    <Layer Name="cal_n100" Type="RASGeometry" Filename=".\cal_n100.g01.hdf" />
+  </Geometries>
+  <MapLayers>
+    <Layer Name="LandCover" Type="LandCoverLayer" Filename=".\LandCover\LandCover.hdf" />
+  </MapLayers>
+  <Terrains>
+    <Layer Name="Terrain" Type="TerrainLayer" Filename=".\Terrain\Terrain.hdf" />
+  </Terrains>
+  <Units>SI Units</Units>
+</RASMapper>

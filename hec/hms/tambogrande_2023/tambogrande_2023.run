@@ -1,0 +1,90 @@
+Run: Initial
+     Description: Piura River to Tambo Grande, march2023; starting values from the CSV tables. Parameters: tc_up 1, tc_low 1, r_ratio 1, cr_up 1, cr_low 1, max_deficit 1, init_deficit_frac 0.5, reach_lag 1
+     Log File: Initial.log
+     DSS File: Initial.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 05:33:01
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 05:33:02
+     Basin: Piura_Initial
+     Precip: Thiessen_obs
+     Control: Event_March2023
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Global_v1
+     Description: Piura River to Tambo Grande, march2023; revision 1: six global multipliers. Parameters: constant_rate 1.137, max_deficit 1.919, init_deficit_frac 0.2636, clark_tc 1.778, clark_r 2.998, reach_lag 1.5
+     Log File: Global_v1.log
+     DSS File: Global_v1.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 05:33:01
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 05:33:30
+     Basin: Piura_Global_v1
+     Precip: Thiessen_obs
+     Control: Event_March2023
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Calibrated
+     Description: Piura River to Tambo Grande, march2023; revision 2: calibrated group multipliers. Parameters: tc_up 2.818, tc_low 0.3973, r_ratio 3.326, cr_up 0.5359, cr_low 1.403, max_deficit 2.492, init_deficit_frac 0.3661, reach_lag 1.558
+     Log File: Calibrated.log
+     DSS File: Calibrated.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 05:33:01
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 05:33:34
+     Basin: Piura_Calibrated
+     Precip: Thiessen_obs
+     Control: Event_March2023
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Calibrated_q05
+     Description: Piura River to Tambo Grande, march2023; revision 2: calibrated group multipliers; initial baseflow x0.5. Parameters: tc_up 2.818, tc_low 0.3973, r_ratio 3.326, cr_up 0.5359, cr_low 1.403, max_deficit 2.492, init_deficit_frac 0.3661, reach_lag 1.558
+     Log File: Calibrated_q05.log
+     DSS File: Calibrated_q05.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 05:33:02
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 05:33:37
+     Basin: Piura_Calibrated_q05
+     Precip: Thiessen_obs
+     Control: Event_March2023
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Calibrated_q15
+     Description: Piura River to Tambo Grande, march2023; revision 2: calibrated group multipliers; initial baseflow x1.5. Parameters: tc_up 2.818, tc_low 0.3973, r_ratio 3.326, cr_up 0.5359, cr_low 1.403, max_deficit 2.492, init_deficit_frac 0.3661, reach_lag 1.558
+     Log File: Calibrated_q15.log
+     DSS File: Calibrated_q15.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 05:33:02
+     Last Execution Date: 27 November 2026
+     Last Execution Time: 05:33:40
+     Basin: Piura_Calibrated_q15
+     Precip: Thiessen_obs
+     Control: Event_March2023
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+

@@ -1,0 +1,325 @@
+Project: tambogrande_seasons
+     Description: Revision 2 seasons project
+     Version: 4.14
+     Filepath Separator: \
+     DSS File Name: tambogrande_seasons.dss
+     Time Zone ID: America/Lima
+End:
+
+Precipitation: Met_S2016
+     Filename: Met_S2016.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Precipitation: Met_S2017
+     Filename: Met_S2017.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Precipitation: Met_S2018
+     Filename: Met_S2018.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Precipitation: Met_S2019
+     Filename: Met_S2019.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Precipitation: Met_S2025
+     Filename: Met_S2025.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Precipitation: Met_S2023
+     Filename: Met_S2023.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Precipitation: Met_S2024
+     Filename: Met_S2024.met
+     Description: 
+     Last Modified Date: 
+     Last Modified Time: 
+End:
+
+Basin: Piura_R2_S2016
+     Filename: Piura_R2_S2016.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:12
+End:
+
+Basin: Piura_R2q05_S2016
+     Filename: Piura_R2q05_S2016.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:17
+End:
+
+Basin: Piura_R2q20_S2016
+     Filename: Piura_R2q20_S2016.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:22
+End:
+
+Basin: Piura_G1_S2016
+     Filename: Piura_G1_S2016.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:28
+End:
+
+Basin: Piura_GV1_S2016
+     Filename: Piura_GV1_S2016.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:33
+End:
+
+Basin: Piura_R2_S2017
+     Filename: Piura_R2_S2017.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:12:57
+End:
+
+Basin: Piura_R2q05_S2017
+     Filename: Piura_R2q05_S2017.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:13:03
+End:
+
+Basin: Piura_R2q20_S2017
+     Filename: Piura_R2q20_S2017.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:13:10
+End:
+
+Basin: Piura_G1_S2017
+     Filename: Piura_G1_S2017.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:13:14
+End:
+
+Basin: Piura_GV1_S2017
+     Filename: Piura_GV1_S2017.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:13:20
+End:
+
+Basin: Piura_R2_S2018
+     Filename: Piura_R2_S2018.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:13:44
+End:
+
+Basin: Piura_R2q05_S2018
+     Filename: Piura_R2q05_S2018.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:13:52
+End:
+
+Basin: Piura_R2q20_S2018
+     Filename: Piura_R2q20_S2018.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:13:57
+End:
+
+Basin: Piura_G1_S2018
+     Filename: Piura_G1_S2018.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:14:02
+End:
+
+Basin: Piura_GV1_S2018
+     Filename: Piura_GV1_S2018.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:14:08
+End:
+
+Basin: Piura_R2_S2019
+     Filename: Piura_R2_S2019.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:14:33
+End:
+
+Basin: Piura_R2q05_S2019
+     Filename: Piura_R2q05_S2019.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:14:39
+End:
+
+Basin: Piura_R2q20_S2019
+     Filename: Piura_R2q20_S2019.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:14:44
+End:
+
+Basin: Piura_G1_S2019
+     Filename: Piura_G1_S2019.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:14:49
+End:
+
+Basin: Piura_GV1_S2019
+     Filename: Piura_GV1_S2019.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:14:57
+End:
+
+Basin: Piura_R2_S2025
+     Filename: Piura_R2_S2025.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+End:
+
+Basin: Piura_R2q05_S2025
+     Filename: Piura_R2q05_S2025.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:28
+End:
+
+Basin: Piura_R2q20_S2025
+     Filename: Piura_R2q20_S2025.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:33
+End:
+
+Basin: Piura_G1_S2025
+     Filename: Piura_G1_S2025.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:40
+End:
+
+Basin: Piura_GV1_S2025
+     Filename: Piura_GV1_S2025.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:46
+End:
+
+Basin: Piura_R2_S2023
+     Filename: Piura_R2_S2023.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:16:10
+End:
+
+Basin: Piura_R2_S2024
+     Filename: Piura_R2_S2024.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:16:20
+End:
+
+Basin: Piura_G1_S2024
+     Filename: Piura_G1_S2024.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:16:26
+End:
+
+Basin: Piura_GV1_S2024
+     Filename: Piura_GV1_S2024.basin
+     Description: 
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:16:32
+End:
+
+Control: Spinup_S2016
+     FileName: Spinup_S2016.control
+     Description: 
+End:
+
+Control: Jan1_S2016
+     FileName: Jan1_S2016.control
+     Description: 
+End:
+
+Control: Spinup_S2017
+     FileName: Spinup_S2017.control
+     Description: 
+End:
+
+Control: Jan1_S2017
+     FileName: Jan1_S2017.control
+     Description: 
+End:
+
+Control: Spinup_S2018
+     FileName: Spinup_S2018.control
+     Description: 
+End:
+
+Control: Jan1_S2018
+     FileName: Jan1_S2018.control
+     Description: 
+End:
+
+Control: Spinup_S2019
+     FileName: Spinup_S2019.control
+     Description: 
+End:
+
+Control: Jan1_S2019
+     FileName: Jan1_S2019.control
+     Description: 
+End:
+
+Control: Spinup_S2025
+     FileName: Spinup_S2025.control
+     Description: 
+End:
+
+Control: Jan1_S2025
+     FileName: Jan1_S2025.control
+     Description: 
+End:
+
+Control: Spinup_S2023
+     FileName: Spinup_S2023.control
+     Description: 
+End:
+
+Control: Spinup_S2024
+     FileName: Spinup_S2024.control
+     Description: 
+End:
+
+Control: Jan1_S2024
+     FileName: Jan1_S2024.control
+     Description: 
+End:
+

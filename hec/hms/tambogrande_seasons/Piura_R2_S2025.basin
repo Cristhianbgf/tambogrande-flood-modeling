@@ -1,0 +1,663 @@
+Basin: Piura_R2_S2025
+     Description: revision 2, season 2025; initial flow x1; parameters tc_up 2.968, tc_low 0.4931, r_ratio 3.595, cr_up 0.3976, cr_low 1.717, max_deficit 2.218, reach_lag 0.759, gw_coef_h 4811
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Version: 4.14
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: SB_Nacara
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 612536.4
+     Canvas Y: 9417061.8
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 2578.0744
+     Downstream: J_Nacara
+
+     Discretization: None
+     File: Piura_R2_S2025.sqlite
+
+     Canopy: Simple
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: Simple
+     Initial Canopy Storage Percent: 0.0
+     Canopy Storage Capacity: 1.1507
+     Crop Coefficient: 1.0
+     End Canopy:
+
+     Surface: None
+
+     LossRate: Deficit Constant
+     Percent Impervious Area: 0.7565
+     Initial Deficit: 118.689215
+     Maximum Deficit: 118.689215
+     Percolation Rate: 5.15088
+     Recovery Factor: 1.0
+
+     Transform: Clark
+     Clark Method: Specified
+     Time of Concentration: 7.270167
+     Storage Coefficient: 26.135742
+     Time Area Method: Default
+
+     Baseflow: Linear Reservoir
+     Groundwater Layer: 1
+     GW-1 Baseflow Fraction: 1.0
+     GW-1 Number Reservoirs: 1
+     GW-1 Routing Coefficient: 4810.63532
+     GW-1 Initial Baseflow: 3.323157
+End:
+
+Subbasin: SB_Tambo_Grande
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 586636.4
+     Canvas Y: 9446719.9
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 1752.1473
+     Downstream: J_Tambo_Grande
+
+     Discretization: None
+     File: Piura_R2_S2025.sqlite
+
+     Canopy: Simple
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: Simple
+     Initial Canopy Storage Percent: 0.0
+     Canopy Storage Capacity: 0.9558
+     Crop Coefficient: 1.0
+     End Canopy:
+
+     Surface: None
+
+     LossRate: Deficit Constant
+     Percent Impervious Area: 1.2544
+     Initial Deficit: 118.689215
+     Maximum Deficit: 118.689215
+     Percolation Rate: 5.15088
+     Recovery Factor: 1.0
+
+     Transform: Clark
+     Clark Method: Specified
+     Time of Concentration: 13.842535
+     Storage Coefficient: 49.762943
+     Time Area Method: Default
+
+     Baseflow: Linear Reservoir
+     Groundwater Layer: 1
+     GW-1 Baseflow Fraction: 1.0
+     GW-1 Number Reservoirs: 1
+     GW-1 Routing Coefficient: 4810.63532
+     GW-1 Initial Baseflow: 2.258531
+End:
+
+Subbasin: SB_Salitral
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 649070.0
+     Canvas Y: 9392427.5
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 1150.325
+     Downstream: J_Salitral
+
+     Discretization: None
+     File: Piura_R2_S2025.sqlite
+
+     Canopy: Simple
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: Simple
+     Initial Canopy Storage Percent: 0.0
+     Canopy Storage Capacity: 1.3452
+     Crop Coefficient: 1.0
+     End Canopy:
+
+     Surface: None
+
+     LossRate: Deficit Constant
+     Percent Impervious Area: 0.3878
+     Initial Deficit: 118.689215
+     Maximum Deficit: 118.689215
+     Percolation Rate: 1.19292
+     Recovery Factor: 1.0
+
+     Transform: Clark
+     Clark Method: Specified
+     Time of Concentration: 21.849622
+     Storage Coefficient: 78.547862
+     Time Area Method: Default
+
+     Baseflow: Linear Reservoir
+     Groundwater Layer: 1
+     GW-1 Baseflow Fraction: 1.0
+     GW-1 Number Reservoirs: 1
+     GW-1 Routing Coefficient: 4810.63532
+     GW-1 Initial Baseflow: 1.482778
+End:
+
+Subbasin: SB_Hacienda_Barrios
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 651410.3
+     Canvas Y: 9424244.4
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 423.1179
+     Downstream: J_Hacienda_Barrios
+
+     Discretization: None
+     File: Piura_R2_S2025.sqlite
+
+     Canopy: Simple
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: Simple
+     Initial Canopy Storage Percent: 0.0
+     Canopy Storage Capacity: 1.2749
+     Crop Coefficient: 1.0
+     End Canopy:
+
+     Surface: None
+
+     LossRate: Deficit Constant
+     Percent Impervious Area: 0.2611
+     Initial Deficit: 134.218645
+     Maximum Deficit: 134.218645
+     Percolation Rate: 0.79528
+     Recovery Factor: 1.0
+
+     Transform: Clark
+     Clark Method: Specified
+     Time of Concentration: 9.658977
+     Storage Coefficient: 34.723346
+     Time Area Method: Default
+
+     Baseflow: Linear Reservoir
+     Groundwater Layer: 1
+     GW-1 Baseflow Fraction: 1.0
+     GW-1 Number Reservoirs: 1
+     GW-1 Routing Coefficient: 4810.63532
+     GW-1 Initial Baseflow: 0.545402
+End:
+
+Subbasin: SB_Corral_del_Medio
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 633979.3
+     Canvas Y: 9433433.6
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 332.4732
+     Downstream: J_Corral_del_Medio
+
+     Discretization: None
+     File: Piura_R2_S2025.sqlite
+
+     Canopy: Simple
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: Simple
+     Initial Canopy Storage Percent: 0.0
+     Canopy Storage Capacity: 1.3236
+     Crop Coefficient: 1.0
+     End Canopy:
+
+     Surface: None
+
+     LossRate: Deficit Constant
+     Percent Impervious Area: 0.4314
+     Initial Deficit: 134.218645
+     Maximum Deficit: 134.218645
+     Percolation Rate: 0.79528
+     Recovery Factor: 1.0
+
+     Transform: Clark
+     Clark Method: Specified
+     Time of Concentration: 9.984821
+     Storage Coefficient: 35.894731
+     Time Area Method: Default
+
+     Baseflow: Linear Reservoir
+     Groundwater Layer: 1
+     GW-1 Baseflow Fraction: 1.0
+     GW-1 Number Reservoirs: 1
+     GW-1 Routing Coefficient: 4810.63532
+     GW-1 Initial Baseflow: 0.42856
+End:
+
+Subbasin: SB_San_Pedro
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 616868.2
+     Canvas Y: 9446812.2
+     Label X: 16.0
+     Label Y: 0.0
+     Area: 157.2695
+     Downstream: J_San_Pedro
+
+     Discretization: None
+     File: Piura_R2_S2025.sqlite
+
+     Canopy: Simple
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: Simple
+     Initial Canopy Storage Percent: 0.0
+     Canopy Storage Capacity: 1.0573
+     Crop Coefficient: 1.0
+     End Canopy:
+
+     Surface: None
+
+     LossRate: Deficit Constant
+     Percent Impervious Area: 0.2166
+     Initial Deficit: 134.218645
+     Maximum Deficit: 134.218645
+     Percolation Rate: 0.79528
+     Recovery Factor: 1.0
+
+     Transform: Clark
+     Clark Method: Specified
+     Time of Concentration: 8.685304
+     Storage Coefficient: 31.223061
+     Time Area Method: Default
+
+     Baseflow: Linear Reservoir
+     Groundwater Layer: 1
+     GW-1 Baseflow Fraction: 1.0
+     GW-1 Number Reservoirs: 1
+     GW-1 Routing Coefficient: 4810.63532
+     GW-1 Initial Baseflow: 0.202722
+End:
+
+Junction: J_San_Pedro
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 609095.0
+     Canvas Y: 9438498.1
+     Label X: 16.0
+     Label Y: 0.0
+     Computation Point: Yes
+     Downstream: R_San_Pedro_to_Nacara
+End:
+
+Junction: J_Corral_del_Medio
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 622831.5
+     Canvas Y: 9426314.3
+     Label X: 16.0
+     Label Y: 0.0
+     Computation Point: Yes
+     Downstream: R_Corral_del_Medio_to_Nacara
+End:
+
+Junction: J_Hacienda_Barrios
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 644146.7
+     Canvas Y: 9415316.5
+     Label X: 16.0
+     Label Y: 0.0
+     Computation Point: Yes
+     Downstream: R_Hacienda_Barrios_to_Nacara
+End:
+
+Junction: J_Salitral
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 628807.0
+     Canvas Y: 9408989.5
+     Label X: 16.0
+     Label Y: 0.0
+     Computation Point: Yes
+     Downstream: R_Salitral_to_Nacara
+End:
+
+Junction: J_Nacara
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 591630.5
+     Canvas Y: 9434752.8
+     Label X: 16.0
+     Label Y: 0.0
+     Computation Point: Yes
+     Downstream: R_Nacara_to_Tambo_Grande
+End:
+
+Junction: J_Tambo_Grande
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 572429.5
+     Canvas Y: 9454208.8
+     Label X: 16.0
+     Label Y: 0.0
+     Computation Point: Yes
+End:
+
+Reach: R_Corral_del_Medio_to_Nacara
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 591630.5
+     Canvas Y: 9434752.8
+     From Canvas X: 622831.5
+     From Canvas Y: 9426314.3
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: J_Nacara
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 240.756137
+     Channel Loss: None
+End:
+
+Reach: R_Salitral_to_Nacara
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 591630.5
+     Canvas Y: 9434752.8
+     From Canvas X: 628807.0
+     From Canvas Y: 9408989.5
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: J_Nacara
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 334.604979
+     Channel Loss: None
+End:
+
+Reach: R_Hacienda_Barrios_to_Nacara
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 591630.5
+     Canvas Y: 9434752.8
+     From Canvas X: 644146.7
+     From Canvas Y: 9415316.5
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: J_Nacara
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 442.696424
+     Channel Loss: None
+End:
+
+Reach: R_San_Pedro_to_Nacara
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 591630.5
+     Canvas Y: 9434752.8
+     From Canvas X: 609095.0
+     From Canvas Y: 9438498.1
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: J_Nacara
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 121.824324
+     Channel Loss: None
+End:
+
+Reach: R_Nacara_to_Tambo_Grande
+     Last Modified Date: 27 November 2026
+     Last Modified Time: 08:15:23
+     Canvas X: 572429.5
+     Canvas Y: 9454208.8
+     From Canvas X: 591630.5
+     From Canvas Y: 9434752.8
+     Label X: 16.0
+     Label Y: 0.0
+     Downstream: J_Tambo_Grande
+
+     Route: Lag
+     Initial Variable: Combined Inflow
+     Lag: 253.473287
+     Channel Loss: None
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: maps\nodes.shp
+          Layer:0
+          Display name: nodes
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: maps\reaches.shp
+          Layer:0
+          Display name: reaches
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+     Map Layer:
+          Filename: maps\subbasins.shp
+          Layer:0
+          Display name: subbasins
+          Minimum Scale: Undefined
+          Maximum Scale: Undefined
+          Layer shown: Yes
+     End Layer:
+End:
+
+Basin Spatial Properties:
+     Coordinate System: PROJCS["WGS 84 / UTM zone 17S",GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4326"]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",-81],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",500000],PARAMETER["false_northing",10000000],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH],AUTHORITY["EPSG","32717"]]
+End:
+
+Basin Schematic Properties:
+     Last View N: 9454208.8
+     Last View S: 9392427.5
+     Last View W: 572429.5
+     Last View E: 651410.3
+     Maximum View N: 9454208.8
+     Maximum View S: 9392427.5
+     Maximum View W: 572429.5
+     Maximum View E: 651410.3
+     Extent Method: Elements
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: No
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:
+
+Computation Point: J_San_Pedro
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J_Corral_del_Medio
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J_Hacienda_Barrios
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J_Salitral
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J_Nacara
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 
+
+Computation Point: J_Tambo_Grande
+     Parameter Set: 1
+     End Parameter Set:
+     Parameter Set: 2
+     End Parameter Set:
+     Parameter Set: 3
+     End Parameter Set:
+     Parameter Set: 4
+     End Parameter Set:
+     Parameter Set: 5
+     End Parameter Set:
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+     Graph Definition: 
+     End Graph Definition: 
+
+End Computation Point: 

@@ -1,0 +1,26 @@
+name: tambogrande-flood
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - earthengine-api
+  - rasterio
+  - rioxarray
+  - geopandas
+  - h5py
+  - pandas
+  - scipy
+  - matplotlib
+  - pyyaml
+  - requests
+  - openpyxl
+  - pytest
+  - scikit-learn
+  - lightgbm
+  - pyproj
+  - pip
+  - pip:
+      # Installed with pip into this environment (not from conda-forge): pysheds 0.5 (D8 delineation) and
+      # hecdss 0.1.33 (USACE package to read and write HEC-DSS 7 files; works on Windows)
+      - pysheds==0.5
+      - hecdss==0.1.33

@@ -1,0 +1,17 @@
+Plan Title=steady 2023-03-22 (CAMELS-PE daily mean 208.7 m3/s)
+Program Version=7.00
+Short Identifier=steady_0322
+Simulation Date=21MAR2023,0600,22MAR2023,1900
+Geom File=g01
+Flow File=u01
+Computation Interval=20SEC
+Output Interval=1HOUR
+Instantaneous Interval=1HOUR
+Mapping Interval=1HOUR
+Run HTab= 1 
+Run UNet= 1 
+Run Sediment= 0 
+Run PostProcess= 1 
+Run WQNet= 0 
+Run RASMapper= 0 
+UNET D2 Cores= 0 

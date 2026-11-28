@@ -1,0 +1,17 @@
+Plan Title=24-28 March 2023 validation, n x1.6, inflow advanced 10 h
+Program Version=7.00
+Short Identifier=val_2503
+Simulation Date=23MAR2023,0700,28MAR2023,1000
+Geom File=g01
+Flow File=u01
+Computation Interval=20SEC
+Output Interval=1HOUR
+Instantaneous Interval=1HOUR
+Mapping Interval=1HOUR
+Run HTab= 1 
+Run UNet= 1 
+Run Sediment= 0 
+Run PostProcess= 1 
+Run WQNet= 0 
+Run RASMapper= 0 
+UNET D2 Cores= 0 

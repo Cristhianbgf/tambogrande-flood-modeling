@@ -1,0 +1,677 @@
+Gage Manager: tambogrande_seasons
+     Gage Manager: tambogrande_seasons
+     Version: 4.14
+     Filepath Separator: \
+End: 
+
+Gage: P_SB_San_Pedro_S2016
+     Gage: P_SB_San_Pedro_S2016
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SAN_PEDRO/PRECIP-INC/01NOV2015/1HOUR/OBS-THIESSEN-S2016/
+     Variant: Variant-1
+       Start Time: 1 November 2015, 00:00
+       End Time: 1 May 2016, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Nacara_S2019
+     Gage: P_SB_Nacara_S2019
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_NACARA/PRECIP-INC/01NOV2018/1HOUR/OBS-THIESSEN-S2019/
+     Variant: Variant-1
+       Start Time: 1 November 2018, 00:00
+       End Time: 1 May 2019, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Nacara_S2018
+     Gage: P_SB_Nacara_S2018
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_NACARA/PRECIP-INC/01NOV2017/1HOUR/OBS-THIESSEN-S2018/
+     Variant: Variant-1
+       Start Time: 1 November 2017, 00:00
+       End Time: 1 May 2018, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Hacienda_Barrios_S2025
+     Gage: P_SB_Hacienda_Barrios_S2025
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_HACIENDA_BARRIOS/PRECIP-INC/01NOV2024/1HOUR/OBS-THIESSEN-S2025/
+     Variant: Variant-1
+       Start Time: 1 November 2024, 00:00
+       End Time: 1 May 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Nacara_S2017
+     Gage: P_SB_Nacara_S2017
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_NACARA/PRECIP-INC/01NOV2016/1HOUR/OBS-THIESSEN-S2017/
+     Variant: Variant-1
+       Start Time: 1 November 2016, 00:00
+       End Time: 1 May 2017, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Hacienda_Barrios_S2024
+     Gage: P_SB_Hacienda_Barrios_S2024
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_HACIENDA_BARRIOS/PRECIP-INC/01NOV2023/1HOUR/OBS-THIESSEN-S2024/
+     Variant: Variant-1
+       Start Time: 1 November 2023, 00:00
+       End Time: 1 May 2024, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Nacara_S2016
+     Gage: P_SB_Nacara_S2016
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_NACARA/PRECIP-INC/01NOV2015/1HOUR/OBS-THIESSEN-S2016/
+     Variant: Variant-1
+       Start Time: 1 November 2015, 00:00
+       End Time: 1 May 2016, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Hacienda_Barrios_S2023
+     Gage: P_SB_Hacienda_Barrios_S2023
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_HACIENDA_BARRIOS/PRECIP-INC/01NOV2022/1HOUR/OBS-THIESSEN-S2023/
+     Variant: Variant-1
+       Start Time: 1 November 2022, 00:00
+       End Time: 1 May 2023, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Corral_del_Medio_S2024
+     Gage: P_SB_Corral_del_Medio_S2024
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_CORRAL_DEL_MEDIO/PRECIP-INC/01NOV2023/1HOUR/OBS-THIESSEN-S2024/
+     Variant: Variant-1
+       Start Time: 1 November 2023, 00:00
+       End Time: 1 May 2024, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Corral_del_Medio_S2023
+     Gage: P_SB_Corral_del_Medio_S2023
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_CORRAL_DEL_MEDIO/PRECIP-INC/01NOV2022/1HOUR/OBS-THIESSEN-S2023/
+     Variant: Variant-1
+       Start Time: 1 November 2022, 00:00
+       End Time: 1 May 2023, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Tambo_Grande_S2023
+     Gage: P_SB_Tambo_Grande_S2023
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_TAMBO_GRANDE/PRECIP-INC/01NOV2022/1HOUR/OBS-THIESSEN-S2023/
+     Variant: Variant-1
+       Start Time: 1 November 2022, 00:00
+       End Time: 1 May 2023, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Tambo_Grande_S2024
+     Gage: P_SB_Tambo_Grande_S2024
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_TAMBO_GRANDE/PRECIP-INC/01NOV2023/1HOUR/OBS-THIESSEN-S2024/
+     Variant: Variant-1
+       Start Time: 1 November 2023, 00:00
+       End Time: 1 May 2024, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_San_Pedro_S2019
+     Gage: P_SB_San_Pedro_S2019
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SAN_PEDRO/PRECIP-INC/01NOV2018/1HOUR/OBS-THIESSEN-S2019/
+     Variant: Variant-1
+       Start Time: 1 November 2018, 00:00
+       End Time: 1 May 2019, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Tambo_Grande_S2025
+     Gage: P_SB_Tambo_Grande_S2025
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_TAMBO_GRANDE/PRECIP-INC/01NOV2024/1HOUR/OBS-THIESSEN-S2025/
+     Variant: Variant-1
+       Start Time: 1 November 2024, 00:00
+       End Time: 1 May 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_San_Pedro_S2018
+     Gage: P_SB_San_Pedro_S2018
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SAN_PEDRO/PRECIP-INC/01NOV2017/1HOUR/OBS-THIESSEN-S2018/
+     Variant: Variant-1
+       Start Time: 1 November 2017, 00:00
+       End Time: 1 May 2018, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_San_Pedro_S2017
+     Gage: P_SB_San_Pedro_S2017
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SAN_PEDRO/PRECIP-INC/01NOV2016/1HOUR/OBS-THIESSEN-S2017/
+     Variant: Variant-1
+       Start Time: 1 November 2016, 00:00
+       End Time: 1 May 2017, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Corral_del_Medio_S2019
+     Gage: P_SB_Corral_del_Medio_S2019
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_CORRAL_DEL_MEDIO/PRECIP-INC/01NOV2018/1HOUR/OBS-THIESSEN-S2019/
+     Variant: Variant-1
+       Start Time: 1 November 2018, 00:00
+       End Time: 1 May 2019, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Corral_del_Medio_S2018
+     Gage: P_SB_Corral_del_Medio_S2018
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_CORRAL_DEL_MEDIO/PRECIP-INC/01NOV2017/1HOUR/OBS-THIESSEN-S2018/
+     Variant: Variant-1
+       Start Time: 1 November 2017, 00:00
+       End Time: 1 May 2018, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Corral_del_Medio_S2017
+     Gage: P_SB_Corral_del_Medio_S2017
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_CORRAL_DEL_MEDIO/PRECIP-INC/01NOV2016/1HOUR/OBS-THIESSEN-S2017/
+     Variant: Variant-1
+       Start Time: 1 November 2016, 00:00
+       End Time: 1 May 2017, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Corral_del_Medio_S2016
+     Gage: P_SB_Corral_del_Medio_S2016
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_CORRAL_DEL_MEDIO/PRECIP-INC/01NOV2015/1HOUR/OBS-THIESSEN-S2016/
+     Variant: Variant-1
+       Start Time: 1 November 2015, 00:00
+       End Time: 1 May 2016, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Hacienda_Barrios_S2019
+     Gage: P_SB_Hacienda_Barrios_S2019
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_HACIENDA_BARRIOS/PRECIP-INC/01NOV2018/1HOUR/OBS-THIESSEN-S2019/
+     Variant: Variant-1
+       Start Time: 1 November 2018, 00:00
+       End Time: 1 May 2019, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Hacienda_Barrios_S2018
+     Gage: P_SB_Hacienda_Barrios_S2018
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_HACIENDA_BARRIOS/PRECIP-INC/01NOV2017/1HOUR/OBS-THIESSEN-S2018/
+     Variant: Variant-1
+       Start Time: 1 November 2017, 00:00
+       End Time: 1 May 2018, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Hacienda_Barrios_S2017
+     Gage: P_SB_Hacienda_Barrios_S2017
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_HACIENDA_BARRIOS/PRECIP-INC/01NOV2016/1HOUR/OBS-THIESSEN-S2017/
+     Variant: Variant-1
+       Start Time: 1 November 2016, 00:00
+       End Time: 1 May 2017, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Hacienda_Barrios_S2016
+     Gage: P_SB_Hacienda_Barrios_S2016
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_HACIENDA_BARRIOS/PRECIP-INC/01NOV2015/1HOUR/OBS-THIESSEN-S2016/
+     Variant: Variant-1
+       Start Time: 1 November 2015, 00:00
+       End Time: 1 May 2016, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Tambo_Grande_S2017
+     Gage: P_SB_Tambo_Grande_S2017
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_TAMBO_GRANDE/PRECIP-INC/01NOV2016/1HOUR/OBS-THIESSEN-S2017/
+     Variant: Variant-1
+       Start Time: 1 November 2016, 00:00
+       End Time: 1 May 2017, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Tambo_Grande_S2018
+     Gage: P_SB_Tambo_Grande_S2018
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_TAMBO_GRANDE/PRECIP-INC/01NOV2017/1HOUR/OBS-THIESSEN-S2018/
+     Variant: Variant-1
+       Start Time: 1 November 2017, 00:00
+       End Time: 1 May 2018, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Nacara_S2025
+     Gage: P_SB_Nacara_S2025
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_NACARA/PRECIP-INC/01NOV2024/1HOUR/OBS-THIESSEN-S2025/
+     Variant: Variant-1
+       Start Time: 1 November 2024, 00:00
+       End Time: 1 May 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Tambo_Grande_S2019
+     Gage: P_SB_Tambo_Grande_S2019
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_TAMBO_GRANDE/PRECIP-INC/01NOV2018/1HOUR/OBS-THIESSEN-S2019/
+     Variant: Variant-1
+       Start Time: 1 November 2018, 00:00
+       End Time: 1 May 2019, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_San_Pedro_S2025
+     Gage: P_SB_San_Pedro_S2025
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SAN_PEDRO/PRECIP-INC/01NOV2024/1HOUR/OBS-THIESSEN-S2025/
+     Variant: Variant-1
+       Start Time: 1 November 2024, 00:00
+       End Time: 1 May 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Nacara_S2024
+     Gage: P_SB_Nacara_S2024
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_NACARA/PRECIP-INC/01NOV2023/1HOUR/OBS-THIESSEN-S2024/
+     Variant: Variant-1
+       Start Time: 1 November 2023, 00:00
+       End Time: 1 May 2024, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Nacara_S2023
+     Gage: P_SB_Nacara_S2023
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_NACARA/PRECIP-INC/01NOV2022/1HOUR/OBS-THIESSEN-S2023/
+     Variant: Variant-1
+       Start Time: 1 November 2022, 00:00
+       End Time: 1 May 2023, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_San_Pedro_S2024
+     Gage: P_SB_San_Pedro_S2024
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SAN_PEDRO/PRECIP-INC/01NOV2023/1HOUR/OBS-THIESSEN-S2024/
+     Variant: Variant-1
+       Start Time: 1 November 2023, 00:00
+       End Time: 1 May 2024, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Salitral_S2019
+     Gage: P_SB_Salitral_S2019
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SALITRAL/PRECIP-INC/01NOV2018/1HOUR/OBS-THIESSEN-S2019/
+     Variant: Variant-1
+       Start Time: 1 November 2018, 00:00
+       End Time: 1 May 2019, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_San_Pedro_S2023
+     Gage: P_SB_San_Pedro_S2023
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SAN_PEDRO/PRECIP-INC/01NOV2022/1HOUR/OBS-THIESSEN-S2023/
+     Variant: Variant-1
+       Start Time: 1 November 2022, 00:00
+       End Time: 1 May 2023, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Salitral_S2018
+     Gage: P_SB_Salitral_S2018
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SALITRAL/PRECIP-INC/01NOV2017/1HOUR/OBS-THIESSEN-S2018/
+     Variant: Variant-1
+       Start Time: 1 November 2017, 00:00
+       End Time: 1 May 2018, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Salitral_S2017
+     Gage: P_SB_Salitral_S2017
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SALITRAL/PRECIP-INC/01NOV2016/1HOUR/OBS-THIESSEN-S2017/
+     Variant: Variant-1
+       Start Time: 1 November 2016, 00:00
+       End Time: 1 May 2017, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Salitral_S2016
+     Gage: P_SB_Salitral_S2016
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SALITRAL/PRECIP-INC/01NOV2015/1HOUR/OBS-THIESSEN-S2016/
+     Variant: Variant-1
+       Start Time: 1 November 2015, 00:00
+       End Time: 1 May 2016, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Tambo_Grande_S2016
+     Gage: P_SB_Tambo_Grande_S2016
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_TAMBO_GRANDE/PRECIP-INC/01NOV2015/1HOUR/OBS-THIESSEN-S2016/
+     Variant: Variant-1
+       Start Time: 1 November 2015, 00:00
+       End Time: 1 May 2016, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Corral_del_Medio_S2025
+     Gage: P_SB_Corral_del_Medio_S2025
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_CORRAL_DEL_MEDIO/PRECIP-INC/01NOV2024/1HOUR/OBS-THIESSEN-S2025/
+     Variant: Variant-1
+       Start Time: 1 November 2024, 00:00
+       End Time: 1 May 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Salitral_S2025
+     Gage: P_SB_Salitral_S2025
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SALITRAL/PRECIP-INC/01NOV2024/1HOUR/OBS-THIESSEN-S2025/
+     Variant: Variant-1
+       Start Time: 1 November 2024, 00:00
+       End Time: 1 May 2025, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Salitral_S2024
+     Gage: P_SB_Salitral_S2024
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SALITRAL/PRECIP-INC/01NOV2023/1HOUR/OBS-THIESSEN-S2024/
+     Variant: Variant-1
+       Start Time: 1 November 2023, 00:00
+       End Time: 1 May 2024, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: P_SB_Salitral_S2023
+     Gage: P_SB_Salitral_S2023
+     Gage Type: Precipitation
+     Last Modified Date: 
+     Last Modified Time: 
+     Reference Height Units: Meters
+     Reference Height: 9.9999
+     Data Source Type: External DSS
+     Filename: ..\tambogrande_seasons_inputs.dss
+     Pathname: /TAMBOGRANDE/SB_SALITRAL/PRECIP-INC/01NOV2022/1HOUR/OBS-THIESSEN-S2023/
+     Variant: Variant-1
+       Start Time: 1 November 2022, 00:00
+       End Time: 1 May 2023, 00:00
+     End Variant: Variant-1
+End: 
